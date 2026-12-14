@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repository sample · Chrome MCP</title>
+<link rel="icon" href="data:,">
+<style>
+  body { max-width: 38rem; margin: 12vh auto; padding: 0 1rem; color: #eff3f8; background: #101215; font: 1rem/1.6 system-ui }
+  table { width: 100%; text-align: left; border-collapse: collapse; font-variant-numeric: tabular-nums }
+  th, td { padding: .6rem .25rem; border-bottom: 1px solid #353c47 }
+  th { color: #a5c8ff }
+  p { color: #a8b3bf }
+</style>
+<h1>Local repositories</h1>
+<p>Practice with two fictional projects. Compare the visible table with the response from <code>/repos.json</code>.</p>
+<table>
+  <thead><tr><th>ID</th><th>Repository</th><th>Stars</th></tr></thead>
+  <tbody></tbody>
+</table>
+<script type="module">
+  const body = document.querySelector('tbody')
+  const response = await fetch('/repos.json')
+  for (const { id, full_name, stargazers_count } of await response.json()) {
+    const row = body.insertRow()
+    for (const value of [id, full_name, stargazers_count]) row.insertCell().textContent = value
+  }
+</script>
+</html>

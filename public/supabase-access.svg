@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1598" viewBox="0 0 1440 1598" role="img" aria-labelledby="title desc"><title id="title">Supabase access in Coach Teddy</title><desc id="desc">The file tree shows which credentials each tool uses and which files to commit. Two example policies compare guest and signed-in access to a tips table.</desc>
+<rect x="0" y="0" width="1440" height="1598" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1440" height="9" rx="0" fill="#129575" stroke="none" stroke-width="1"/>
+<text x="60" y="59" font-size="18" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="2" fill="#006950">COACH TEDDY    /    WEB APP</text>
+<text x="58" y="122" font-size="56" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Supabase access by folder</text>
+<text x="61" y="167" font-size="26" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Your app or shell must load a .env file. Subfolders don’t inherit its values automatically.</text>
+<g transform="translate(1336 93) scale(2.4)">
+<path d="M-15 -10 A15 6 0 1 0 15 -10 A15 6 0 1 0 -15 -10 V10 A15 6 0 0 0 15 10 V-10 M-15 0 A15 6 0 0 0 15 0" stroke="#006950" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="43" y="205" width="1354" height="51" rx="8" fill="#EEF2F6" stroke="none" stroke-width="1"/>
+<text x="65" y="238" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#445B70">TOOL OR FILE</text>
+<text x="582" y="238" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#445B70">WHAT IT CAN DO</text>
+<text x="1229" y="238" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#445B70">GITHUB</text>
+<path d="M1150 257 V610" stroke="#D6E0EB" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(83 306) scale(1)">
+<path d="M-14 -13 H14 Q17 -13 17 -10 V7 Q17 10 14 10 H-14 Q-17 10 -17 7 V-10 Q-17 -13 -14 -13 Z M-17 4 H17 M0 10 V15 M-7 15 H7 M-6 -8 L-2 -5 L-6 -2 M2 -2 H7" stroke="#6243A4" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="113" y="300" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Codex Desktop + plugin</text>
+<text x="113" y="330" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">OAuth via Supabase MCP</text>
+<path d="M448 306 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 300 L551 306 L543 312" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="300" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#6243A4">Codex uses its own Supabase login</text>
+<text x="582" y="331" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Start with read-only SQL on one dev project.</text>
+<text x="1274" y="313" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#445B70">Outside repo</text>
+<path d="M61 356 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(83 406) scale(1)">
+<rect x="-17" y="-13" width="34" height="26" rx="4" fill="none" stroke="#6243A4" stroke-width="2.4"/>
+<path d="M-9 -5 L-4 0 L-9 5 M0 5 H9" stroke="#6243A4" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="113" y="399" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Computer environment</text>
+<text x="113" y="429" font-size="20" font-family="Menlo, Consolas, monospace" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">SUPABASE_ACCESS_TOKEN</text>
+<path d="M448 406 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 400 L551 406 L543 412" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="400" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#6243A4">CLI admin tasks · scoped personal token</text>
+<text x="582" y="431" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Set it for one command. Avoid global access.</text>
+<text x="1274" y="413" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#445B70">Outside repo</text>
+<path d="M61 456 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(83 503) scale(1)">
+<path d="M-16 -9 Q-16 -12 -13 -12 H-4 L1 -7 H13 Q16 -7 16 -4 V10 Q16 13 13 13 H-13 Q-16 13 -16 10 Z M-16 -3 H16" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="113" y="511" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">/project/</text>
+<path d="M448 503 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 497 L551 503 L543 509" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="511" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Workspace for several apps</text>
+<text x="1274" y="510" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#445B70">Outside repo</text>
+<path d="M83 527 V649" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83 556 V567 Q83 577 93 577 H107" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(129 577) scale(1)">
+<rect x="-11" y="-2" width="22" height="17" rx="3" fill="none" stroke="#A23A2B" stroke-width="2.5"/>
+<path d="M-7 -2 V-7 A7 7 0 0 1 7 -7 V-2 M0 5 V8" stroke="#A23A2B" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="159" y="585" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">.env</text>
+<path d="M448 577 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 571 L551 577 L543 583" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="571" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Shared scripts load this file explicitly</text>
+<text x="582" y="602" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Keep each app’s Supabase keys in its own project.</text>
+<text x="1274" y="584" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#445B70">Outside repo</text>
+<rect x="104" y="623" width="1292" height="518" rx="18" fill="#F6F9FF" stroke="#BED1F3" stroke-width="1.6"/>
+<rect x="105" y="624" width="1290" height="77" rx="16" fill="#E7EFFD" stroke="none" stroke-width="1"/>
+<rect x="105" y="671" width="1290" height="30" rx="0" fill="#E7EFFD" stroke="none" stroke-width="1"/>
+<path d="M83 641 V652 Q83 662 93 662 H104" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(129 662) scale(1)">
+<path d="M-16 -9 Q-16 -12 -13 -12 H-4 L1 -7 H13 Q16 -7 16 -4 V10 Q16 13 13 13 H-13 Q-16 13 -16 10 Z M-16 -3 H16" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="159" y="670" font-size="25" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">coach_teddy_webapp/</text>
+<text x="581" y="670" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#2255BB">Git repository starts here</text>
+<text x="1274" y="669" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2255BB">Repo root</text>
+<path d="M1150 701 V1125" stroke="#D6E0EB" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 687 V1017" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 718 V729 Q129 739 139 739 H153" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(175 739) scale(1)">
+<path d="M-11 -15 H3 L11 -7 V13 Q11 15 9 15 H-9 Q-11 15 -11 13 Z M3 -15 V-7 H11" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-5 1 H5 M-5 7 H3" stroke="#2255BB" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="205" y="747" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">.gitignore</text>
+<path d="M448 739 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 733 L551 739 L543 745" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1199" y="719" width="150" height="40" rx="20" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<g transform="translate(1225 739) scale(1)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#006950" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1244" y="746" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Commit</text>
+<path d="M129 790 V801 Q129 811 139 811 H153" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(175 811) scale(1)">
+<path d="M-11 -15 H3 L11 -7 V13 Q11 15 9 15 H-9 Q-11 15 -11 13 Z M3 -15 V-7 H11" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-5 1 H5 M-5 7 H3" stroke="#2255BB" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="205" y="819" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">.env.example</text>
+<path d="M448 811 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 805 L551 811 L543 817" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1199" y="791" width="150" height="40" rx="20" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<g transform="translate(1225 811) scale(1)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#006950" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1244" y="818" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Commit</text>
+<text x="582" y="747" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Ignore</text>
+<text x="660" y="747" font-size="22" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#A23A2B">.env</text>
+<text x="730" y="747" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">and</text>
+<text x="784" y="747" font-size="22" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#A23A2B">.env.local</text>
+<path d="M206 775 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="819" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">List variable names with blank values.</text>
+<path d="M206 847 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 904 V915 Q129 925 139 925 H153" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(175 925) scale(1)">
+<rect x="-11" y="-2" width="22" height="17" rx="3" fill="none" stroke="#A23A2B" stroke-width="2.5"/>
+<path d="M-7 -2 V-7 A7 7 0 0 1 7 -7 V-2 M0 5 V8" stroke="#A23A2B" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="205" y="933" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">.env</text>
+<rect x="1199" y="905" width="150" height="40" rx="20" fill="#FFEBE5" stroke="none" stroke-width="1"/>
+<g transform="translate(1225 925) scale(1)">
+<path d="M-5 -5 L5 5 M-5 5 L5 -5" stroke="#A23A2B" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1244" y="932" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#A23A2B">Ignore</text>
+<path d="M320 925 H458 M458 885 V964" stroke="#7895B4" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="458" cy="925" r="4" fill="#7895B4"/>
+<path d="M458 885 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 879 L551 885 L543 891" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M458 964 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 958 L551 964 L543 970" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="880" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#A23A2B">Server only</text>
+<text x="730" y="880" font-size="21" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#A23A2B">SUPABASE_SECRET_KEY</text>
+<text x="582" y="911" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Bypasses row-level security. Admin jobs only.</text>
+<text x="582" y="958" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Browser</text>
+<text x="702" y="958" font-size="21" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">SUPABASE_PUBLISHABLE_KEY</text>
+<text x="582" y="989" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">Expose only this key and the project URL.</text>
+<path d="M206 1005 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 1017 V1028 Q129 1038 139 1038 H153" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(175 1038) scale(1)">
+<path d="M-16 -9 Q-16 -12 -13 -12 H-4 L1 -7 H13 Q16 -7 16 -4 V10 Q16 13 13 13 H-13 Q-16 13 -16 10 Z M-16 -3 H16" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="205" y="1046" font-size="24" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">page1/</text>
+<path d="M448 1038 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 1032 L551 1038 L543 1044" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="1046" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Frontend code runs in the visitor’s browser.</text>
+<rect x="1199" y="1018" width="150" height="40" rx="20" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<g transform="translate(1225 1038) scale(1)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#006950" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1244" y="1045" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Commit</text>
+<path d="M175 1060 V1079" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 1079 V1090 Q175 1100 185 1100 H199" stroke="#98B0C8" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(221 1100) scale(1)">
+<path d="M-11 -15 H3 L11 -7 V13 Q11 15 9 15 H-9 Q-11 15 -11 13 Z M3 -15 V-7 H11" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-3 0 L-7 4 L-3 8 M3 0 L7 4 L3 8" stroke="#2255BB" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="251" y="1108" font-size="23" font-family="Menlo, Consolas, monospace" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">public_table_call</text>
+<path d="M505 1100 H550" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543 1094 L551 1100 L543 1106" stroke="#7593B1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="1108" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Use the key. Add a user token after sign-in.</text>
+<rect x="1199" y="1080" width="150" height="40" rx="20" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<g transform="translate(1225 1100) scale(1)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#006950" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1244" y="1107" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Commit</text>
+<path d="M370 1122 V1164 H1062 V1189 M370 1164 V1189" stroke="#2255BB" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="370" cy="1164" r="4" fill="#2255BB"/>
+<path d="M364 1181 L370 1189 L376 1181" stroke="#2255BB" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1056 1181 L1062 1189 L1068 1181" stroke="#2255BB" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="48" y="1200" width="653" height="224" rx="15" fill="#FFFFFF" stroke="#CAD8E5" stroke-width="1.6"/>
+<rect x="49" y="1201" width="651" height="64" rx="14" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<rect x="49" y="1246" width="651" height="19" rx="0" fill="#E0F6ED" stroke="none" stroke-width="1"/>
+<g transform="translate(84 1233) scale(1.1)">
+<path d="M-12 0 A12 12 0 1 0 12 0 A12 12 0 1 0 -12 0 M-12 0 H12 M0 -12 Q-11 0 0 12 Q11 0 0 -12" stroke="#006950" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="112" y="1241" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#006950">Guest</text>
+<text x="677" y="1240" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="end" letter-spacing="0" fill="#006950">Publishable key</text>
+<text x="75" y="1305" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Read published tips and submit new ones</text>
+<text x="75" y="1336" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">for review. No edits or deletes.</text>
+<circle cx="89" cy="1381" r="14" fill="#006950"/>
+<g transform="translate(89 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="112" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Read</text>
+<circle cx="235" cy="1381" r="14" fill="#006950"/>
+<g transform="translate(235 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="258" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Add</text>
+<circle cx="381" cy="1381" r="14" fill="#647587"/>
+<g transform="translate(381 1381) scale(0.92)">
+<path d="M-5 -5 L5 5 M-5 5 L5 -5" stroke="#FFFFFF" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="404" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#445B70">Edit</text>
+<circle cx="527" cy="1381" r="14" fill="#647587"/>
+<g transform="translate(527 1381) scale(0.92)">
+<path d="M-5 -5 L5 5 M-5 5 L5 -5" stroke="#FFFFFF" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="550" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#445B70">Delete</text>
+<rect x="739" y="1200" width="653" height="224" rx="15" fill="#FFFFFF" stroke="#CAD8E5" stroke-width="1.6"/>
+<rect x="740" y="1201" width="651" height="64" rx="14" fill="#E7EFFD" stroke="none" stroke-width="1"/>
+<rect x="740" y="1246" width="651" height="19" rx="0" fill="#E7EFFD" stroke="none" stroke-width="1"/>
+<g transform="translate(775 1233) scale(1.1)">
+<path d="M-5 -6 A5 5 0 1 0 5 -6 A5 5 0 1 0 -5 -6 M-11 11 Q-11 1 0 1 Q11 1 11 11" stroke="#2255BB" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="803" y="1241" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#2255BB">Signed-in user</text>
+<text x="1368" y="1240" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="end" letter-spacing="0" fill="#2255BB">Publishable key + user token</text>
+<text x="766" y="1305" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">Manage their own drafts. They can’t edit</text>
+<text x="766" y="1336" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#132942">another user’s tips.</text>
+<circle cx="780" cy="1381" r="14" fill="#2255BB"/>
+<g transform="translate(780 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="803" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Read</text>
+<circle cx="926" cy="1381" r="14" fill="#2255BB"/>
+<g transform="translate(926 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="949" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Add</text>
+<circle cx="1072" cy="1381" r="14" fill="#2255BB"/>
+<g transform="translate(1072 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1095" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Edit</text>
+<circle cx="1218" cy="1381" r="14" fill="#2255BB"/>
+<g transform="translate(1218 1381) scale(0.92)">
+<path d="M-7 0 L-2 5 L7 -5" stroke="#FFFFFF" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1241" y="1388" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Delete</text>
+<rect x="443" y="1145" width="553" height="37" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="719" y="1172" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2255BB">Example permissions for the tips table</text>
+<text x="60" y="1473" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#132942">Table grants control which actions are allowed. Row-level security (RLS) controls which rows you can access.</text>
+<path d="M60 1501 H1383" stroke="#D6E0EB" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="1542" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#445B70">GitHub receives committed files when you push. If Git already tracks .env, untrack it and rotate any exposed secrets.</text>
+<text x="60" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" fill="#445B70">Docs</text>
+<a xlink:href="https://supabase.com/docs/guides/getting-started/api-keys">
+<text x="123" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#2255BB">Supabase keys</text>
+</a>
+<a xlink:href="https://supabase.com/docs/guides/api/securing-your-api">
+<text x="283" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#2255BB">Table permissions</text>
+</a>
+<a xlink:href="https://supabase.com/docs/guides/ai-tools/mcp">
+<text x="462" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#2255BB">Supabase MCP</text>
+</a>
+<a xlink:href="https://supabase.com/docs/reference/api/introduction">
+<text x="626" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#2255BB">Admin tokens</text>
+</a>
+<a xlink:href="https://docs.github.com/en/get-started/git-basics/ignoring-files">
+<text x="773" y="1577" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="start" letter-spacing="0" fill="#2255BB">Git ignore rules</text>
+</a>
+</svg>

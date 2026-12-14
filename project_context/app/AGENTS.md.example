@@ -1,0 +1,17 @@
+# Development rules for this app
+
+## Before editing
+
+Read BRIEF.md for the user journey and acceptance tests. Inspect package.json and the current diff if present. Work in this repository only and preserve unrelated edits.
+
+## Implementation
+
+- Use React, TypeScript, Vite, Tailwind CSS and npm. Target Node 22.12 or newer on a supported LTS release. Keep package-lock.json in sync.
+- Keep data access separate from components. Start with local sample data, with no external services required.
+- Label inputs, preserve keyboard focus, and check narrow screens, long content, empty results and failed saves.
+- Keep real .env files private. VITE_ values are public. Never expose privileged keys to a browser or print secrets.
+- If a task requires Supabase, identify the development project first. Enforce ownership with row level security. Keep remote writes and publishing within the user's stated scope.
+
+## Before handing off
+
+Run npm test and npm run build once the app is scaffolded. Exercise the primary journey in a browser at mobile and desktop widths when available. Fix failures and rerun the checks. Report the preview command, test outcomes and any gaps.

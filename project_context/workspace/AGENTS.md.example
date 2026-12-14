@@ -1,0 +1,7 @@
+# Workspace conventions
+
+- Keep each app in its own Git repository directly under this folder. Treat codex_setup as a reference library.
+- Identify the target repository before changing files. Read that repository's AGENTS.md and BRIEF.md when present. Leave sibling repositories alone.
+- Work with sample data first. Check the intended account, project and environment before any remote change. Use a dedicated browser profile for web work.
+- A local .env may hold shared development credentials. Only trusted server code should read the individual values it needs. Keep them out of logs, browser code, Git and chat.
+- Run the target project's documented checks. Report what you verified, anything you could not run and how to preview the result.
