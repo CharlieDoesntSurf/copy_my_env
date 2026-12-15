@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowRight, ArrowUpRight, Download, Check, ChevronDown, RotateCcw } from 'lucide-react'
-import { BrandIcon, CopyButton, DownloadZip, External, PluginIcons } from './Tools'
+import { Diagram, BrandIcon, CopyButton, DownloadZip, External, PluginIcons } from './Tools'
 import { FileBrowser, PromptLibrary } from './Resources'
 import { asset, promptText, repo } from './library'
 import { steps } from './steps'
@@ -32,6 +32,7 @@ function Header({ view }: { view: string }) {
             ['setup', 'Setup guide'],
             ['files', 'Starter files'],
             ['prompts', 'Prompts'],
+            ['supabase', 'Supabase'],
           ].map(([page, label]) => (
             <a key={page} href={'#' + page} aria-current={page === view ? 'page' : undefined}>
               {label}
@@ -56,8 +57,7 @@ function Hero() {
           Copy my env<span aria-hidden>_</span>
         </h1>
         <p>
-          Set up Codex on your Mac with the tools, permissions, and prompts to build an app in one
-          shot.
+          Set up Codex on your Mac and build Field Notes, a searchable notebook, with one prompt.
         </p>
         <div className="actions flex flex-wrap gap-3">
           <CopyButton
@@ -86,6 +86,7 @@ function Checklist({ step }: { step: string }) {
       document.getElementById('step-' + step)?.scrollIntoView({ block: 'start' })
     }
   }, [step])
+  const remaining = steps.find((item) => !done.includes(item.id))
   function save(next: string[]) {
     setDone(next)
     try {
@@ -118,6 +119,20 @@ function Checklist({ step }: { step: string }) {
           </button>
         </div>
       </div>
+      {done.length > 0 && remaining && (
+        <button
+          className="resume-step"
+          onClick={() => {
+            setOpen((prev) => prev.includes(remaining.id) ? prev : [...prev, remaining.id])
+            const row = document.getElementById('step-' + remaining.id)
+            row?.scrollIntoView({ block: 'start' })
+            row?.querySelector<HTMLButtonElement>('.row-button')?.focus({ preventScroll: true })
+          }}
+        >
+          <span>Resume setup · {remaining.label}</span>
+          <ArrowRight size={16} aria-hidden />
+        </button>
+      )}
       {unsaved && (
         <p role="status">
           Your browser has blocked local storage. Progress only lasts until you leave this page.
@@ -258,13 +273,26 @@ function App() {
     return () => window.removeEventListener('hashchange', update)
   }, [])
   const [page, ...rest] = route.split('/')
-  const view = ['files', 'prompts'].includes(page) ? page : 'setup'
+  const view = ['files', 'prompts', 'supabase'].includes(page) ? page : 'setup'
   const path = rest.join('/')
   return (
     <>
       <Header view={view} />
       <main className="shell">
-        {view === 'files' ? (
+        {view === 'supabase' ? (
+          <article className="access-guide">
+            <h1>Who can access Supabase?</h1>
+            <p>Codex signs in through its Supabase plugin. Your app connects separately. Each app must load its settings. A parent folder’s <code>.env</code> file doesn’t load automatically.</p>
+            <Diagram />
+            <h2>What goes in GitHub?</h2>
+            <p>Commit <code>.gitignore</code> and a blank <code>.env.example</code>. Keep real values in the app’s ignored <code>.env</code> or <code>.env.local</code>. A shared script must explicitly load a parent folder’s file.</p>
+            <h2>Which key goes where?</h2>
+            <p>The browser uses the project URL and publishable key. After sign-in, it also sends the user’s token. Keep the secret key on the server because it bypasses row-level security. Reserve personal access tokens for CLI administration.</p>
+            <h2>Who can change a tip?</h2>
+            <p>Table grants allow actions such as reading or editing. Row-level security (RLS) limits which rows those actions can affect. In the Coach Teddy example, guests can read published tips and submit new ones for review. Signed-in users can also edit or delete their own drafts.</p>
+            <a className="text-link" href="#setup/supabase">Configure Supabase access <ArrowRight size={16} /></a>
+          </article>
+        ) : view === 'files' ? (
           <FileBrowser path={path} />
         ) : view === 'prompts' ? (
           <PromptLibrary slug={path} />

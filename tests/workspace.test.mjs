@@ -8,7 +8,7 @@ import { join } from 'node:path'
 function sandbox(t) {
   const home = mkdtempSync(join(tmpdir(), 'guide-home-'))
   t.after(() => rmSync(home, { recursive: true, force: true }))
-  const env = { PATH: process.env.PATH, HOME: home, GIT_CONFIG_NOSYSTEM: '1' }
+  const env = { PATH: process.env.PATH, HOME: home, USERPROFILE: home, GIT_CONFIG_NOSYSTEM: '1' }
   const run = (...args) =>
     execFileSync(process.execPath, ['project_context/init.mjs', ...args], {
       env,
@@ -27,7 +27,9 @@ test('preview makes no changes and the helper creates an isolated sibling repo',
   const git = (...args) => execFileSync('git', args, { cwd: app, env, encoding: 'utf8' }).trim()
   assert.equal(git('branch', '--show-current'), 'main')
   assert.equal(git('check-ignore', '.env', '.env.local', '.env.example'), '.env\n.env.local')
-  assert.equal(statSync(join(parent, '.env')).mode & 0o777, 0o600)
+  const file = statSync(join(parent, '.env'))
+  assert.ok(file.isFile())
+  if (process.platform !== 'win32') assert.equal(file.mode & 0o777, 0o600)
   for (const f of ['.env.example', 'AGENTS.md', 'BRIEF.md']) assert.ok(existsSync(join(app, f)))
   assert.throws(() => run(), /already exists/)
 })
