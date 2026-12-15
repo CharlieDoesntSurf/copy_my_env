@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowRight, ArrowUpRight, Download, Check, ChevronDown, RotateCcw } from 'lucide-react'
 import { Diagram, BrandIcon, CopyButton, DownloadZip, External, PluginIcons } from './Tools'
-import { FileBrowser, PromptLibrary } from './Resources'
+import { FileBrowser, OriginalPrompt, PromptLibrary } from './Resources'
 import { asset, promptText, repo } from './library'
 import { steps } from './steps'
 import './style.css'
@@ -29,13 +29,19 @@ function Header({ view }: { view: string }) {
         </a>
         <nav aria-label="Main">
           {[
-            ['setup', 'Setup guide'],
-            ['files', 'Starter files'],
+            ['setup', 'Setup guide', 'Setup'],
+            ['files', 'Starter files', 'Files'],
             ['prompts', 'Prompts'],
             ['supabase', 'Supabase'],
-          ].map(([page, label]) => (
-            <a key={page} href={'#' + page} aria-current={page === view ? 'page' : undefined}>
-              {label}
+            ['original-prompt', 'Original prompt'],
+          ].map(([page, label, short]) => (
+            <a key={page} href={'#' + page} aria-label={label} aria-current={page === view ? 'page' : undefined}>
+              {short ? (
+                <>
+                  <span className="full-label">{label}</span>
+                  <span className="short-label">{short}</span>
+                </>
+              ) : label}
             </a>
           ))}
         </nav>
@@ -63,6 +69,7 @@ function Hero() {
           <CopyButton
             value={promptText('setup')}
             label="Copy setup prompt"
+            hint="Paste into a new Codex chat to check your Mac."
             className="button primary"
           />
           <DownloadZip />
@@ -273,13 +280,15 @@ function App() {
     return () => window.removeEventListener('hashchange', update)
   }, [])
   const [page, ...rest] = route.split('/')
-  const view = ['files', 'prompts', 'supabase'].includes(page) ? page : 'setup'
+  const view = ['files', 'prompts', 'supabase', 'original-prompt'].includes(page) ? page : 'setup'
   const path = rest.join('/')
   return (
     <>
       <Header view={view} />
       <main className="shell">
-        {view === 'supabase' ? (
+        {view === 'original-prompt' ? (
+          <OriginalPrompt />
+        ) : view === 'supabase' ? (
           <article className="access-guide">
             <h1>Who can access Supabase?</h1>
             <p>Codex signs in through its Supabase plugin. Your app connects separately. Each app must load its settings. A parent folder’s <code>.env</code> file doesn’t load automatically.</p>

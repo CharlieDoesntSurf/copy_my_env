@@ -1,6 +1,6 @@
 # Copy my env
 
-[Open the setup checklist](https://charliedoesntsurf.github.io/copy_my_env/) · [Read the prompts](https://charliedoesntsurf.github.io/copy_my_env/#prompts) · [Get the offline guide](https://charliedoesntsurf.github.io/copy_my_env/guide.html)
+[Open the setup checklist](https://charliedoesntsurf.github.io/copy_my_env/) · [Read the prompts](https://charliedoesntsurf.github.io/copy_my_env/#prompts) · [Original prompt](https://charliedoesntsurf.github.io/copy_my_env/#original-prompt) · [Get the offline guide](https://charliedoesntsurf.github.io/copy_my_env/guide.html)
 
 Set up Codex on a Mac and use one prompt to build **Field Notes**, a small searchable notebook. The first build works in your browser with no API keys. The optional recipes show how to import data, add sign-in and run an authenticated Supabase Edge Function.
 

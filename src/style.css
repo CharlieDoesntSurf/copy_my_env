@@ -142,7 +142,15 @@ footer a,
 .topbar nav a {
   height: 100%;
   position: relative;
+  white-space: nowrap;
   color: #ababaf;
+}
+.short-label {
+  display: none;
+}
+@media (max-width: 530px), (min-width: 761px) and (max-width: 875px) {
+  .full-label { display: none; }
+  .short-label { display: inline; }
 }
 .topbar nav a:hover,
 .topbar nav a[aria-current] {
@@ -1373,6 +1381,35 @@ body:has(dialog[open]) {
   max-width: 900px;
   margin: 0 auto;
   padding: 42px 0;
+}
+.original-prompt {
+  max-width: 900px;
+  margin-inline: auto;
+}
+.original-prompt .library-heading {
+  align-items: center;
+  gap: 10px;
+}
+.original-prompt .library-heading h1 {
+  font-size: clamp(23px, 6.8vw, 42px);
+}
+.original-prompt .readme {
+  font-size: 16px;
+  color: #dedee2;
+}
+.original-prompt ol ol {
+  margin-top: 6px;
+  color: #bdbdc6;
+}
+.original-prompt ol ol li + li {
+  margin-top: 3px;
+}
+.original-prompt ol > li::marker {
+  color: var(--orange);
+  font-weight: 550;
+}
+.original-prompt ol ol li::marker {
+  color: var(--muted);
 }
 .access-guide h1 {
   font-size: clamp(28px, 4vw, 42px);

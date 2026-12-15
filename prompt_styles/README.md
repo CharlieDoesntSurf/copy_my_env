@@ -1,5 +1,7 @@
 # Prompts you can copy
 
+Read the [original project prompt](original.md) to see how this guide started.
+
 Open the **app repository** in Codex. Choose a prompt below and paste its full text into a new chat. Each asks for a change, a boundary and a way to verify the result.
 
 | Goal | Prompt | How to tell it worked |

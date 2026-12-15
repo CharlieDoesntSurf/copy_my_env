@@ -38,10 +38,12 @@ export function CopyButton({
   value,
   label = 'Copy',
   className = 'copy-small',
+  hint,
 }: {
   value: string
   label?: string
   className?: string
+  hint?: string
 }) {
   const [copied, setCopied] = useState(false)
   const timer = useRef<number | undefined>(undefined)
@@ -63,9 +65,9 @@ export function CopyButton({
         {copied ? <Check size={17} aria-hidden /> : <Copy size={17} aria-hidden />}
         {copied ? 'Copied!' : label}
       </button>
-      {copied && className.includes('primary') && (
+      {copied && hint && (
         <span className="copy-notice" role="status">
-          Paste into a new Codex chat to check your Mac.
+          {hint}
         </span>
       )}
       <dialog ref={manual} aria-label="Manual copy" className="copy-modal">

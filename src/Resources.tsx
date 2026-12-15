@@ -6,6 +6,25 @@ import { CopyButton, DownloadZip, External, Snippet } from './Tools'
 
 const groups = ['project_context', 'prompt_styles', 'retrieving_data', 'supabase']
 
+export function OriginalPrompt() {
+  const text = promptText('original')
+  return (
+    <section className="library original-prompt">
+      <a className="back" href="#setup">
+        <ArrowLeft size={16} />
+        Setup checklist
+      </a>
+      <div className="library-heading">
+        <h1>Original prompt</h1>
+        <CopyButton value={text} label="Copy prompt" className="button primary" />
+      </div>
+      <article className="file-panel readme">
+        <Markdown>{text}</Markdown>
+      </article>
+    </section>
+  )
+}
+
 export function FileBrowser({ path }: { path: string }) {
   const file = Object.hasOwn(files, path) ? path : 'project_context/README.md'
   const section = file.split('/')[0]

@@ -13,7 +13,7 @@ const sources = import.meta.glob<string>(
   [
     '../project_context/{README.md,init.mjs}',
     '../project_context/{app,workspace}/{AGENTS.md.example,BRIEF.md}',
-    '../prompt_styles/{README,setup,one-shot,style-study,reuse-code}.md',
+    '../prompt_styles/{README,setup,one-shot,style-study,reuse-code,original}.md',
     '../retrieving_data/{README.md,recipes.test.mjs}',
     '../retrieving_data/structured_api/{README.md,import.mjs,adapter.mjs,sample.json,table.sql}',
     '../retrieving_data/chrome_mcp/{README.md,index.html,serve.mjs}',

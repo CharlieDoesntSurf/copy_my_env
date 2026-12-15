@@ -1,5 +1,17 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
+
+async function openOriginalPrompt(page: Page) {
+  const title = { name: 'Original prompt', exact: true }
+  const link = page.getByRole('navigation', { name: 'Main' }).getByRole('link', title)
+  await expect(link).toHaveAttribute('href', '#original-prompt')
+  await link.click()
+  await expect(page).toHaveURL(/#original-prompt$/)
+  await expect(page.getByRole('heading', title)).toBeVisible()
+  await expect(page.getByRole('article').getByText('Okay, we have a new project.')).toBeVisible()
+  await expect(page.locator('ol').first().locator(':scope > li')).toHaveCount(10)
+  await expect(page.getByRole('button', { name: 'Copy prompt', exact: true })).toBeVisible()
+}
 
 for (const width of [1440, 390, 320, 768]) {
   test('guide and steps at ' + width, async ({ page }, info) => {
@@ -35,6 +47,9 @@ for (const width of [1440, 390, 320, 768]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
     await page.getByRole('link', { name: 'Configure Supabase access' }).click()
     await expect(page.locator('#body-supabase')).toBeVisible()
+    await openOriginalPrompt(page)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+    await page.screenshot({ path: info.outputPath('original.png') })
     expect(errors).toEqual([])
   })
 }
@@ -73,6 +88,11 @@ test('copy controls use the original templates', async ({ page, context }) => {
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
     readFileSync('project_context/app/.env.example', 'utf8'),
   )
+  await openOriginalPrompt(page)
+  await page.getByRole('button', { name: 'Copy prompt', exact: true }).click()
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(
+    readFileSync('prompt_styles/original.md', 'utf8').trim(),
+  )
 })
 
 test('all embedded README links resolve in the starter library', async ({ page }) => {
@@ -106,6 +126,7 @@ test('standalone file opens offline with its fonts, images, prompts and diagram'
   await page.keyboard.press('Escape')
   await page.getByRole('link', { name: 'Prompts', exact: true }).click()
   await expect(page.locator('pre')).toContainText('Help me set up this Mac')
+  await openOriginalPrompt(page)
   expect(
     await page.evaluate(async () => {
       await document.fonts.ready
